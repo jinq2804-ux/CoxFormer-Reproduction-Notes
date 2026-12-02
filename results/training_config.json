@@ -1,0 +1,49 @@
+{
+  "spots": 192,
+  "genes": 200,
+  "epochs": 16,
+  "batch_size": 8,
+  "learning_rate": 0.0001,
+  "completed_epochs": 16,
+  "mode": "formal",
+  "sample": "CID4535",
+  "seed": 42,
+  "device": "mps",
+  "modality": "location",
+  "pattern": "spot",
+  "hidden_dim_argument": 512,
+  "decoder_d_model": 512,
+  "attention_heads": 8,
+  "decoder_layers": 1,
+  "feedforward_dim": 1024,
+  "dropout": 0.1,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "scheduler_steps_in_official_source": "once, after the epoch loop in this commit",
+  "loss": "Official weighted Huber, per-gene residual std delta, plus .001 * mean(abs(pred))",
+  "weight_non_zero": 0.5,
+  "checkpoint_selection": "final epoch; under 20 epoch early-stopping warmup",
+  "train_embedding_shape": [
+    180,
+    512
+  ],
+  "train_expression_shape": [
+    180,
+    192
+  ],
+  "context_shape": [
+    1,
+    192,
+    2
+  ],
+  "train_data_sha256": "a636e0974c3fc5158dd28ef63e1d5178c6b525de78546562f524f98ac173f9f4",
+  "training_seconds": 12.188726666005095,
+  "process_peak_rss_bytes_macos": 628129792,
+  "model_parameters": 3814145,
+  "optimizer_checks": {
+    "steps": 352,
+    "first_gradient_finite": true,
+    "first_parameter_max_delta": 9.957700967788696e-05
+  },
+  "mps_driver_allocated_bytes_after_training": 212598784
+}

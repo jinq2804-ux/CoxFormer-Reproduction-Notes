@@ -1,0 +1,43 @@
+# Local credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Raw data, model artifacts and archives
+/data/
+/datasets/
+/checkpoints/
+/weights/
+*.h5ad
+*.h5
+*.hdf5
+*.mtx
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+*.tar
+*.gz
+
+# Environments, caches and scratch files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.DS_Store
+~$*
+*.log
+*.tmp

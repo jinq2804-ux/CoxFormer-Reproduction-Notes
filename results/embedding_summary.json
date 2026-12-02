@@ -1,0 +1,33 @@
+{
+  "object_type": "DataFrame",
+  "columns": [
+    "gene_name",
+    "Coexpress"
+  ],
+  "first_row_vector_type": "ndarray",
+  "dtype": "float32",
+  "file_bytes": 68861410,
+  "sha256": "483270b1a1f9f6f005cd2919a23ef374e4f719354b16441941cf46c7ede957f6",
+  "shape": [
+    32016,
+    512
+  ],
+  "ensembl_like_symbols": 0,
+  "duplicate_symbols": 0,
+  "nan": 0,
+  "inf": 0,
+  "zero_norm_rows": 0,
+  "mean": -0.47945261001586914,
+  "std": 15.413383483886719,
+  "min": -151.66622924804688,
+  "max": 160.034423828125,
+  "quantiles_01_50_99": [
+    -56.758564949035645,
+    0.024965531192719936,
+    36.42797603607177
+  ],
+  "pca_explained_variance_ratio": [
+    0.07630227506160736,
+    0.05286571383476257
+  ]
+}

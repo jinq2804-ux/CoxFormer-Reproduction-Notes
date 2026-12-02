@@ -1,0 +1,27 @@
+{
+  "cpu": {
+    "ok": true,
+    "shape": [
+      4,
+      48
+    ],
+    "loss": 0.05140125751495361,
+    "finite_gradient": true,
+    "max_parameter_delta": 9.993836283683777e-05,
+    "seconds": 0.7988052910077386,
+    "process_peak_rss_bytes": 393887744
+  },
+  "mps": {
+    "ok": true,
+    "shape": [
+      4,
+      48
+    ],
+    "loss": 0.05140035226941109,
+    "finite_gradient": true,
+    "max_parameter_delta": 9.99346375465393e-05,
+    "seconds": 3.893442916974891,
+    "process_peak_rss_bytes": 513048576,
+    "mps_driver_allocated_bytes": 103546880
+  }
+}
